@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Granero El Antioqueño</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#333;
+    }
+
+    header{
+      background:#2e7d32;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+    }
+
+    .hero{
+      position:relative;
+      width:100%;
+      height:500px;
+      overflow:hidden;
+    }
+
+    .hero img{
+      width:100%;
+      height:500px;
+      object-fit:cover;
+    }
+
+    .overlay{
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.4);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      font-size:40px;
+      font-weight:bold;
+      text-align:center;
+      padding:20px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:40px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .menu{
+      padding:30px;
+    }
+
+    details{
+      margin-bottom:20px;
+      background:white;
+      padding:15px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    summary{
+      font-size:22px;
+      font-weight:bold;
+      cursor:pointer;
+      color:#2e7d32;
+    }
+
+    .content{
+      margin-top:15px;
+      line-height:1.8;
+    }
+
+    form{
+      margin-top:15px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+
+    input, textarea{
+      padding:12px;
+      border:1px solid #ccc;
+      border-radius:8px;
+      width:100%;
+    }
+
+    button{
+      background:#2e7d32;
+      color:white;
+      padding:12px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    button:hover{
+      background:#1b5e20;
+    }
+
+    footer{
+      background:#2e7d32;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    a{
+      color:#1b5e20;
+      text-decoration:none;
+      font-weight:bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>GRANERO EL ANTIOQUEÑO</h1>
+  <p>Calidad, frescura y tradición familiar</p>
+</header>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1542838132-92c53300491e" alt="Canasta Familiar">
+  <div class="overlay">
+    Productos frescos de la canasta familiar
+  </div>
+</section>
+
+<section class="gallery">
+
+  <img src="https://images.unsplash.com/photo-1506617564039-2f3b650b7010" alt="Verduras">
+
+  <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b" alt="Lácteos">
+
+  <img src="https://images.unsplash.com/photo-1547592180-85f173990554" alt="Frutas">
+
+  <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6" alt="Canasta Familiar">
+
+</section>
+
+<section class="menu">
+
+  <!-- CONTACTENOS -->
+  <details>
+    <summary>📞 Contáctenos</summary>
+
+    <div class="content">
+      <p>
+        WhatsApp:
+        <a href="https://wa.me/573126192531" target="_blank">
+          3126192531
+        </a>
+      </p>
+    </div>
+  </details>
+
+  <!-- PQRS -->
+  <details>
+    <summary>📋 PQRS</summary>
+
+    <div class="content">
+
+      <details>
+        <summary>📖 Definiciones</summary>
+
+        <div class="content">
+
+          <p><strong>Cliente:</strong> Persona que consume, compra productos. A su vez utiliza los servicios de un profesional o empresa.</p>
+
+          <p><strong>Petición:</strong> “acto de solicitar algo, ya sea de forma formal o informal. Es una demanda, un ruego o una súplica dirigida a una persona o entidad con el objetivo de obtener algo que se desea o necesita.”</p>
+
+          <p><strong>Queja:</strong> “Es una forma por la cual el cliente comunica un problema o una situación que le genera malestar.”</p>
+
+          <p><strong>Reclamo:</strong> “Solicitud formal realizada por el cliente o por un miembro del equipo para expresar insatisfacción, solicitar una reparación o resolver un problema relacionado con nuestro servicio.”</p>
+
+          <p><strong>Sugerencia:</strong> Es una propuesta o recomendación por parte de un cliente o de un miembro del equipo de trabajo del Granero el Antioqueño, para mejorar algún aspecto o en el caso que tal aspecto no exista, se implemente.</p>
+
+          <p><strong>Feedback:</strong> “También conocido como retroalimentación, es un proceso donde se comunica sobre el desempeño o comportamiento.”</p>
+
+        </div>
+      </details>
+
+      <!-- POLITICAS -->
+      <details>
+        <summary>📑 Políticas</summary>
+
+        <div class="content">
+
+          <ul>
+            <li>Las solicitudes serán respondidas en un tiempo máximo de 15 días hábiles.</li>
+            <li>Las quejas y reclamos serán analizados con respeto y confidencialidad.</li>
+            <li>El Granero El Antioqueño busca brindar soluciones oportunas y efectivas.</li>
+            <li>La información suministrada por el cliente será protegida.</li>
+            <li>Las sugerencias serán evaluadas para mejorar continuamente el servicio.</li>
+
+          </ul>
+
+        </div>
+      </details>
+
+      <!-- PETICIONES -->
+      <details>
+        <summary>❓ Peticiones</summary>
+
+        <form>
+          <input type="text" placeholder="Nombre completo">
+          <input type="email" placeholder="Correo electrónico">
+          <textarea rows="5" placeholder="Escribe tu petición"></textarea>
+          <button type="submit">Enviar Petición</button>
+        </form>
+
+      </details>
+
+      <!-- QUEJAS -->
+      <details>
+        <summary>⚠️ Quejas</summary>
+
+        <form>
+          <input type="text" placeholder="Nombre completo">
+          <input type="email" placeholder="Correo electrónico">
+          <textarea rows="5" placeholder="Escribe tu queja"></textarea>
+          <button type="submit">Enviar Queja</button>
+        </form>
+
+      </details>
+
+      <!-- RECLAMOS -->
+      <details>
+        <summary>📢 Reclamos</summary>
+
+        <form>
+          <input type="text" placeholder="Nombre completo">
+          <input type="email" placeholder="Correo electrónico">
+          <textarea rows="5" placeholder="Escribe tu reclamo"></textarea>
+          <button type="submit">Enviar Reclamo</button>
+        </form>
+
+      </details>
+
+      <!-- SOLICITUDES -->
+      <details>
+        <summary>📝 Solicitudes</summary>
+
+        <form>
+          <input type="text" placeholder="Nombre completo">
+          <input type="email" placeholder="Correo electrónico">
+          <textarea rows="5" placeholder="Escribe tu solicitud"></textarea>
+          <button type="submit">Enviar Solicitud</button>
+        </form>
+
+      </details>
+
+    </div>
+  </details>
+
+</section>
+
+<footer>
+  <p>© 2026 Granero El Antioqueño - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
